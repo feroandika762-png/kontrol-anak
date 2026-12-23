@@ -9,7 +9,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.keluarga.kuncianak"
+        applicationId = "com.keluarga.kuncianak.v2"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
