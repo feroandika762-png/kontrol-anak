@@ -12,7 +12,7 @@
     android:allowBackup="false"
     android:icon="@drawable/logo"
     android:roundIcon="@drawable/logo"
-    android:label="Kontrol Keluarga"
+    android:label="Kontrol Keluarga V2"
     android:theme="@style/Theme.AppCompat.Light.NoActionBar">
 
         <activity
