@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471198157117",
+    "project_id": "kuncianakv2",
+    "storage_bucket": "kuncianakv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471198157117:android:b95b00eed637272000dd54",
+        "android_client_info": {
+          "package_name": "com.keluarga.kuncianak.v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF4idZ9cYLMAZ2ib54vdvz7segjnXoQL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
